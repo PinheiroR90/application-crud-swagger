@@ -1,0 +1,17 @@
+{
+  "name": "nodejs-swagger",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "json-web-token": "^3.2.0",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
